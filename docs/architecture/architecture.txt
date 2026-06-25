@@ -1,0 +1,11 @@
+Users
+   |
+Load Balancer
+   |
+Node.js API Servers
+   |
+--------------------
+|                  |
+Redis          MySQL
+                   |
+              Read Replicas
